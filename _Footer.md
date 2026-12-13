@@ -1,0 +1,1 @@
+[SharedGPT 1.4](https://github.com/proff8282free0-hash/SharedGPT) · [Windows x64](https://github.com/proff8282free0-hash/SharedGPT/releases/latest) · [Web](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [Support · Помощь](https://github.com/proff8282free0-hash/SharedGPT/discussions)

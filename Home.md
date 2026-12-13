@@ -1,11 +1,39 @@
-Welcome to the SharedGPT wiki!
-<img width="1564" height="1064" alt="Вход в чат" src="https://github.com/user-attachments/assets/b79399be-da6d-466e-9d9b-58b5d4b21d1c" />
-<img width="1567" height="1063" alt="Вод в чат 2" src="https://github.com/user-attachments/assets/754d1341-9af3-47f1-b462-60371728ca6e" />
-<img width="1560" height="1061" alt="Чат" src="https://github.com/user-attachments/assets/f03f5d35-f329-476a-b8fe-5bb6958d27e1" />
-<img width="784" height="533" alt="Чат 2" src="https://github.com/user-attachments/assets/944fa439-8e7b-4968-a94f-d47de199b6aa" />
-<img width="783" height="531" alt="Чат проба" src="https://github.com/user-attachments/assets/321b7393-17a9-476e-bbf4-c09f606ec4a7" />
-<img width="1566" height="1053" alt="Чат проба 2" src="https://github.com/user-attachments/assets/44946987-293a-4fd2-b2e2-ea4f63e0cf60" />
-<img width="1564" height="1060" alt="Подключение" src="https://github.com/user-attachments/assets/1252becf-4155-40b3-b08e-ef97348b3ae1" />
-<img width="1566" height="1065" alt="Подключение 2" src="https://github.com/user-attachments/assets/08e18800-4d20-45fe-bc67-6da63b7fa6cb" />
-<img width="1563" height="1063" alt="Отправка файлов" src="https://github.com/user-attachments/assets/5a811994-dc4a-4850-b487-68c9c6fee724" />
-<img width="1566" height="1062" alt="Отправка файлов 2" src="https://github.com/user-attachments/assets/15a86113-6c21-4de4-af48-26198ed11818" />
+![SharedGPT · Общий чат GPT](https://raw.githubusercontent.com/proff8282free0-hash/SharedGPT/main/docs/sharedgpt.svg)
+
+**[Download for Windows x64 · Скачать для Windows](https://github.com/proff8282free0-hash/SharedGPT/releases/latest/download/SharedGPT-Windows-x64.zip)**  ·  [Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/)  ·  [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/latest)
+
+### Get started · Начало работы
+
+| English | Русский |
+| --- | --- |
+| [Install, sign in and invite people](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start) | [Установка, вход и приглашения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU) |
+| [Send from Classic and Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex) | [Отправка из Classic и Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex-RU) |
+| [Files and privacy](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy) | [Файлы и приватность](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy-RU) |
+| [Fix a problem](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting) | [Решение проблем](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting-RU) |
+| [Screenshots](https://github.com/proff8282free0-hash/SharedGPT/wiki/Screenshots) | [Как выглядит программа](https://github.com/proff8282free0-hash/SharedGPT/wiki/Screenshots) |
+
+### Which code do I share? · Какой код передать?
+
+| Code / Код | English | Русский |
+| --- | --- | --- |
+| **16** | **Invite** · Share privately with your team. Valid for 7 days. | **Приглашение** · Передайте участникам лично. Действует 7 дней. |
+| **10** | Sign-in · Enter only on your own PC. Valid for 3 minutes. | Вход · Введите только на своём ПК в течение 3 минут. |
+| **AI-…** | Optional plugin pairing · Keep private. | Привязка дополнительного плагина · Никому не передавайте. |
+
+### Send a file from Classic · Отправка из Classic
+
+**English**
+
+1. **Connect Classic** in the shared room. In Classic, type `Send this file to John` after a file card appears. Check the recipient and file on the panel, then press Enter.
+2. **Check the receipt on the panel** before sending again. If several people share the name, enter a full name or a unique @nickname.
+
+**Русский**
+
+1. В общей комнате нажмите **Подключить Classic**. Когда в Classic появится готовая карточка файла, напишите `Отправь Ивану этот файл`. Сверьте получателя и файл на панели, затем нажмите Enter.
+2. **Проверьте доставку на панели**, прежде чем повторять. При совпадении имён укажите полное имя или уникальный @ник.
+
+> Messages and files are stored on the server without end-to-end encryption. Never post private codes in public support requests.
+>
+> Переписка и файлы хранятся на сервере без сквозного шифрования. Не публикуйте личные коды в обращениях за помощью.
+
+[Questions · Вопросы](https://github.com/proff8282free0-hash/SharedGPT/discussions) · [Report a bug · Сообщить об ошибке](https://github.com/proff8282free0-hash/SharedGPT/issues/new/choose)
