@@ -1,15 +1,19 @@
 ![SharedGPT · Общий чат GPT](https://raw.githubusercontent.com/proff8282free0-hash/SharedGPT/main/docs/sharedgpt.svg)
 
-**[Windows x64 · Installer / Установщик 1.7.1](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.1/SharedGPT-Setup-1.7.1-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.1/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.1/SHA256SUMS.txt)
+**[Windows x64 · Installer / Установщик 1.7.2](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SharedGPT-Setup-1.7.2-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SHA256SUMS.txt)
 
-[Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [What’s new · Что нового в 1.7.1](https://github.com/proff8282free0-hash/SharedGPT/releases/tag/v1.7.1)
+[Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [What’s new · Что нового в 1.7.2](https://github.com/proff8282free0-hash/SharedGPT/releases/tag/v1.7.2)
+
+If you have **1.7.0 or 1.7.1** installed, run the 1.7.2 installer once in the same folder. No uninstall is needed.
+
+Если у вас установлена **1.7.0 или 1.7.1**, один раз запустите мастер 1.7.2 поверх прежней версии. Удалять её не нужно.
 
 ### Get started · Начало работы
 
 | English | Русский |
 | --- | --- |
 | [Install, sign in and invite people](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start) | [Установка, вход и приглашения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU) |
-| [Update from 1.7.0 and older releases](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates) | [Переход с 1.7.0 и более ранних версий](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления) |
+| [Update from 1.7.0, 1.7.1 or earlier](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates) | [Переход с 1.7.0, 1.7.1 и более ранних версий](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления) |
 | [Tutorial and settings](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#tutorial-and-settings) | [Обучение и настройки](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обучение-и-настройки) |
 | [Messages and images](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#messages-and-images) | [Сообщения и изображения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#сообщения-и-изображения) |
 | [Voice messages](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#voice-messages) | [Голосовые сообщения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#голосовые-сообщения) |
