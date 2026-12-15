@@ -1,15 +1,18 @@
 ![SharedGPT · Общий чат GPT](https://raw.githubusercontent.com/proff8282free0-hash/SharedGPT/main/docs/sharedgpt.svg)
 
-**[Windows x64 · Installer / Установщик 1.5.0](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SharedGPT-Setup-1.5.0-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SHA256SUMS.txt)
+**[Windows x64 · Installer / Установщик 1.6.0](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.6.0/SharedGPT-Setup-1.6.0-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.6.0/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.6.0/SHA256SUMS.txt)
 
-[Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [What’s new · Что нового в 1.5.0](https://github.com/proff8282free0-hash/SharedGPT/releases/tag/v1.5.0)
+[Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [What’s new · Что нового в 1.6.0](https://github.com/proff8282free0-hash/SharedGPT/releases/tag/v1.6.0)
 
 ### Get started · Начало работы
 
 | English | Русский |
 | --- | --- |
 | [Install, sign in and invite people](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start) | [Установка, вход и приглашения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU) |
-| [Upgrade from 1.4.1 and check for updates](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates) | [Переход с 1.4.1 и проверка обновлений](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления) |
+| [Upgrade from 1.5.1, 1.5.0 or 1.4.1](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates) | [Переход с 1.5.1, 1.5.0 или 1.4.1](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления) |
+| [Tutorial and settings](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#tutorial-and-settings) | [Обучение и настройки](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обучение-и-настройки) |
+| [Voice messages](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#voice-messages) | [Голосовые сообщения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#голосовые-сообщения) |
+| [AI tasks](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#ai-tasks) | [Задания ИИ](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#задания-ии) |
 | [Send from Classic and Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex) | [Отправка из Classic и Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex-RU) |
 | [Files and privacy](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy) | [Файлы и приватность](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy-RU) |
 | [Fix a problem](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting) | [Решение проблем](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting-RU) |
@@ -27,12 +30,12 @@
 
 **English**
 
-1. **Connect Classic** in the shared room. In Classic, type `Send this file to John` after a file card appears. Check the recipient and file on the panel, then press Enter.
+1. In the room, select **ChatGPT Classic and Codex → Connect Classic**. Check that **Commands in Classic** is on. In Classic, type `Send this file to John` after a file card appears. Check the recipient and file on the panel, then press Enter.
 2. **Check the receipt on the panel** before sending again. If several people share the name, enter a full name or a unique @nickname.
 
 **Русский**
 
-1. В общей комнате нажмите **Подключить Classic**. Когда в Classic появится готовая карточка файла, напишите `Отправь Ивану этот файл`. Сверьте получателя и файл на панели, затем нажмите Enter.
+1. В чате выберите **ChatGPT Classic и Codex → Подключить Classic**. Убедитесь, что включены **Команды в Classic**. Когда в Classic появится готовая карточка файла, напишите `Отправь Ивану этот файл`. Сверьте получателя и файл на панели, затем нажмите Enter.
 2. **Проверьте доставку на панели**, прежде чем повторять. При совпадении имён укажите полное имя или уникальный @ник.
 
 > Messages and files are stored on the server without end-to-end encryption. Never post private codes in public support requests.
