@@ -1,12 +1,15 @@
 ![SharedGPT · Общий чат GPT](https://raw.githubusercontent.com/proff8282free0-hash/SharedGPT/main/docs/sharedgpt.svg)
 
-**[Download for Windows x64 · Скачать для Windows](https://github.com/proff8282free0-hash/SharedGPT/releases/latest/download/SharedGPT-Windows-x64.zip)**  ·  [Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/)  ·  [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/latest)
+**[Windows x64 · Installer / Установщик 1.5.0](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SharedGPT-Setup-1.5.0-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.5.0/SHA256SUMS.txt)
+
+[Web app · Веб-версия](https://obshchiy-chat-gpt.gleamingorbit12.chatgpt.site/) · [What’s new · Что нового в 1.5.0](https://github.com/proff8282free0-hash/SharedGPT/releases/tag/v1.5.0)
 
 ### Get started · Начало работы
 
 | English | Русский |
 | --- | --- |
 | [Install, sign in and invite people](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start) | [Установка, вход и приглашения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU) |
+| [Upgrade from 1.4.1 and check for updates](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates) | [Переход с 1.4.1 и проверка обновлений](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления) |
 | [Send from Classic and Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex) | [Отправка из Classic и Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex-RU) |
 | [Files and privacy](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy) | [Файлы и приватность](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy-RU) |
 | [Fix a problem](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting) | [Решение проблем](https://github.com/proff8282free0-hash/SharedGPT/wiki/Troubleshooting-RU) |
