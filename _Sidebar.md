@@ -1,6 +1,6 @@
 **[SharedGPT](https://github.com/proff8282free0-hash/SharedGPT/wiki/Home)**
 
-**[Windows x64 · Installer / Установщик 1.8.1](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.1/SharedGPT-Setup-1.8.1-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.1/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.1/SHA256SUMS.txt)
+**[Windows x64 · Installer / Установщик 1.8.2](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.2/SharedGPT-Setup-1.8.2-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.2/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.2/SHA256SUMS.txt)
 
 **English**
 
@@ -11,7 +11,7 @@
 - [Messages and images](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#messages-and-images)
 - [Voice messages](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#voice-messages)
 - [AI tasks and tutorial](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#ai-tasks)
-- [Codex task status and replies](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#codex-task-status-and-replies)
+- [Task status and replies](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#task-status-and-replies)
 - [PC help](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#pc-help)
 - [Send from Classic and Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex)
 - [Files and privacy](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy)
@@ -27,7 +27,7 @@
 - [Сообщения и изображения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#сообщения-и-изображения)
 - [Голосовые сообщения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#голосовые-сообщения)
 - [Задания ИИ и обучение](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#задания-ии)
-- [Статусы и ответы Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#статусы-и-ответы-codex)
+- [Статусы и ответы помощников](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#статусы-и-ответы-помощников)
 - [Помощь на ПК](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#помощь-на-пк)
 - [Отправка из Classic и Codex](https://github.com/proff8282free0-hash/SharedGPT/wiki/Classic-and-Codex-RU)
 - [Файлы и приватность](https://github.com/proff8282free0-hash/SharedGPT/wiki/Files-and-privacy-RU)
