@@ -23,11 +23,19 @@ Check the panel and chat history before retrying. Classic's own reply may not re
 
 ## Codex can't find the chat
 
-Keep both executables in the same folder. To update, close the apps and extract the entire ZIP into the original folder. Before moving it, run **Disconnect Codex.cmd** there. Restart Codex, then reconnect from the new folder. In a new Codex conversation, ask it to list chats through `shared-gpt-chat`.
+Keep both executables in the same folder. To update a portable copy, close the apps and extract the entire ZIP into the original folder. Before moving it, run **Disconnect Codex.cmd** there. Restart Codex, then reconnect from the new folder. In a new Codex conversation, ask it to list chats through `shared-gpt-chat`. Version 1.8.2 includes an updated Codex module. If the file is in use, close Codex, retry the update and reopen Codex after installation.
 
 ## An upload stopped
 
 Check the connection and let the automatic retries finish. If needed, retry the same draft with the original file unchanged. Check available disk space. FAT32 cannot store a file of exactly 4 GiB.
+
+## The task arrived but there is no reply
+
+**Delivered** means the recipient’s app received the task. **Completed** means the answer stayed on the recipient’s PC. The recipient can review the result and select **Send to author**. Check the chat history before retrying, especially if the task shows **Replied**.
+
+Open a new empty Classic chat without plugins. Wait for the panel prompt and paste the full request, including the `Request` line. After pressing Enter, keep the same conversation open. Switching chats can interrupt the wait.
+
+If the error recurs, note the time and the button you pressed. Open **Settings → Diagnostics**, choose **App events** and select **Save report…**. Review the file before sharing it.
 
 ## Get help
 
