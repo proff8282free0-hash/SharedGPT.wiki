@@ -5,10 +5,12 @@
 ## Send a file in a chat
 
 1. Check the recipient above the message box. **Everyone in this chat** shares the attachment with all members. For private delivery, select one person. If names match, compare the ID suffixes.
-2. Select the paperclip and choose one non-empty file. Add an optional caption. **Enter** sends and **Shift + Enter** starts a new line.
+2. Select the paperclip or drag one non-empty file from File Explorer into the chat. Check the recipient in the preview. The file goes into the draft and keeps your text. Add a caption if desired. Upload starts when you select **Send**. By default, **Enter** sends and **Shift+Enter** starts a new line.
 3. Keep the original file unchanged and the app open until the upload finishes. To stop an upload in progress, select **Cancel**.
 
 The maximum is **4 GiB per file** (4,294,967,296 bytes). Large uploads use 5 MiB parts. Messages and captions can contain up to 12,000 characters. To download, select the attachment and choose where to save it. A full 4 GiB file needs a drive such as NTFS or exFAT and enough free space.
+
+For an AI task, create a private draft and attach one UTF-8 TXT, MD, JSON or CSV file up to **32 KiB**. Remove any existing attachment first. You can drop one file at a time. Folders and multiple files are unsupported. **PC help** accepts text only.
 
 ## Choose a file for AI delivery
 
