@@ -1,12 +1,13 @@
 **[SharedGPT](https://github.com/proff8282free0-hash/SharedGPT/wiki/Home)**
 
-**[Windows x64 · Installer / Установщик 1.7.2](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SharedGPT-Setup-1.7.2-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.7.2/SHA256SUMS.txt)
+**[Windows x64 · Installer / Установщик 1.8.0](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.0/SharedGPT-Setup-1.8.0-x64.exe)** · [Portable ZIP / Переносимая версия](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.0/SharedGPT-Windows-x64.zip) · [SHA-256](https://github.com/proff8282free0-hash/SharedGPT/releases/download/v1.8.0/SHA256SUMS.txt)
 
 **English**
 
 - [Install, sign in and invite people](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start)
 - [Version and updates](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#updates)
 - [Tutorial and settings](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#tutorial-and-settings)
+- [Chat backgrounds](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#chat-backgrounds)
 - [Messages and images](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#messages-and-images)
 - [Voice messages](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#voice-messages)
 - [AI tasks](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start#ai-tasks)
@@ -22,6 +23,7 @@
 - [Установка, вход и приглашения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU)
 - [Версия и обновления](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обновления)
 - [Обучение и настройки](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#обучение-и-настройки)
+- [Фон чата](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#фон-чата)
 - [Сообщения и изображения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#сообщения-и-изображения)
 - [Голосовые сообщения](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#голосовые-сообщения)
 - [Задания ИИ](https://github.com/proff8282free0-hash/SharedGPT/wiki/Quick-start-RU#задания-ии)
